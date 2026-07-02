@@ -18,9 +18,12 @@ This project predicts future stock closing prices using historical stock market 
 - Yahoo Finance API
 
 ## Results
-- Model: Linear Regression
-- MAE: 1.98
-- Successfully predicted next-day stock prices
+
+- Model Used: Linear Regression
+- Mean Absolute Error (MAE): 1.98
+- Latest Closing Price: $250.60
+- Predicted Next Day Price: $250.59
+- Successfully visualized Actual vs Predicted stock trends
 
 ## Author
 Mirthika G
